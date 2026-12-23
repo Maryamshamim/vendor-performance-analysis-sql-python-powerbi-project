@@ -50,7 +50,6 @@ Effective inventory and sales management are critical in the retail sector. This
 ---
 <h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
 
-'''
 vendor-performance-analysis/
 │ 
 ├── README.md
@@ -69,8 +68,6 @@ vendor-performance-analysis/
 └── dashboard/                  # Power BI dashboard file
     └── vendor_performance_dashboard.pbix
 
-
-'''
 ---
 <h2><a class="anchor" id="data-cleaning--preparation"></a>Data Cleaning preparation</h2>
 
